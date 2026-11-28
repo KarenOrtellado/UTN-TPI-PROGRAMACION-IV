@@ -4,7 +4,7 @@ Aplicación web completa para un negocio de comidas: **backend** FastAPI + SQLMo
 
 **Alumna:** Karen Vanessa Ortellado · Legajo 100766 · UTN — Tecnicatura Universitaria en Programación a Distancia
 
-- Repositorio: `PEGAR-AQUI-LA-URL-DEL-REPOSITORIO-DE-GITHUB`
+- Repositorio: `https://github.com/KarenOrtellado/UTN-TPI-PROGRAMACION-IV.git`
 - Video de demostración (10–15 min): `https://youtu.be/w_p8Fa6msDk`
 
 ## Requisitos
